@@ -21,7 +21,7 @@ public class DepartamentoService {
 	
 	public DepartamentoService(DepartamentoRepository deptoRepo, SedeRepository sedeRepo) {
 		super();
-		this.deptoRepo = deptoRepo;
+		this.deptoRepo = deptoRepo; 
 		this.sedeRepo = sedeRepo;
 	}
 
