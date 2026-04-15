@@ -18,6 +18,7 @@ public class EmpleadoService {
 	public EmpleadoService(EmpleadoRepository empleadoRepo) {
 		super();
 		this.empleadoRepo = empleadoRepo;
+		//Pruebas
 	}
 	
 	public List<Empleado> findEmpleadoPorNombre(String nombre){
